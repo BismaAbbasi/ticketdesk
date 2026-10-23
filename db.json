@@ -1,0 +1,248 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Sara",
+      "email": "user@test.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": 2,
+      "name": "Ali",
+      "email": "agent@test.com",
+      "password": "123456",
+      "role": "agent"
+    },
+    {
+      "id": 3,
+      "name": "Adam",
+      "email": "admin@test.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": 4,
+      "name": "Bisma",
+      "email": "bisma@test.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": 5,
+      "name": "Aifactor",
+      "email": "aifac@test.com",
+      "password": "123456",
+      "role": "agent"
+    }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "title": "Cannot login to portal",
+      "description": "I get an error when I click login.",
+      "priority": "high",
+      "status": "open",
+      "createdBy": 1,
+      "createdAt": "2026-10-01"
+    },
+    {
+      "id": 2,
+      "title": "Payment gateway timeout",
+      "description": "The checkout page throws a 504 error when processing card payments.",
+      "priority": "high",
+      "status": "in-progress",
+      "createdBy": 4,
+      "createdAt": "2026-10-05"
+    },
+    {
+      "id": 3,
+      "title": "Update profile avatar fails",
+      "description": "Uploading a PNG image above 2MB returns an unhandled exception.",
+      "priority": "medium",
+      "status": "open",
+      "createdBy": 1,
+      "createdAt": "2026-10-10"
+    },
+    {
+      "id": 4,
+      "title": "Dark mode toggle glitch",
+      "description": "The theme resets back to light mode whenever the browser refreshes.",
+      "priority": "low",
+      "status": "closed",
+      "createdBy": 4,
+      "createdAt": "2026-10-12"
+    },
+    {
+      "id": 5,
+      "title": "Export to CSV button unresponsive",
+      "description": "Clicking export on the reports table triggers no action.",
+      "priority": "medium",
+      "status": "open",
+      "createdBy": 1,
+      "createdAt": "2026-10-14"
+    },
+    {
+      "id": 6,
+      "title": "Reset password email not received",
+      "description": "User requested password reset multiple times but received no email link.",
+      "priority": "high",
+      "status": "in-progress",
+      "createdBy": 4,
+      "createdAt": "2026-10-15"
+    },
+    {
+      "id": 7,
+      "title": "Typo in user settings header",
+      "description": "The word 'Notifications' is misspelled as 'Notifcations' under account settings.",
+      "priority": "low",
+      "status": "closed",
+      "createdBy": 1,
+      "createdAt": "2026-10-16"
+    },
+    {
+      "id": 8,
+      "title": "Dashboard charts failing to load on Safari",
+      "description": "Charts are blank when viewing the dashboard on Safari browser version 17.",
+      "priority": "medium",
+      "status": "open",
+      "createdBy": 4,
+      "createdAt": "2026-10-18"
+    },
+    {
+      "title": "GT601  Unplanned Outage",
+      "description": "Detected: 2026-10-08 21:45:00\nLast Known Running: 2026-10-08 21:40:00 (1.04 MW)\nDuration: 5 days 14 hrs 15 min (and counting still offline at end of dataset)",
+      "priority": "medium",
+      "status": "closed",
+      "createdBy": 1,
+      "createdAt": "2026-10-21",
+      "id": 9
+    },
+    {
+      "title": "check latest changes in app",
+      "description": "Changes have been made to the app, kindly end the review",
+      "priority": "medium",
+      "status": "open",
+      "createdBy": 1,
+      "createdAt": "2026-10-21",
+      "id": 10
+    },
+    {
+      "title": "adding a ticket",
+      "description": "demonstration purpose",
+      "priority": "medium",
+      "status": "in-progress",
+      "createdBy": 2,
+      "createdAt": "2026-10-21",
+      "id": 11
+    },
+    {
+      "title": "creating another ticket",
+      "description": "data fetching issue",
+      "priority": "medium",
+      "status": "open",
+      "createdBy": 2,
+      "createdAt": "2026-10-21",
+      "id": 12
+    },
+    {
+      "title": "bug found on website",
+      "description": "set password bug ",
+      "priority": "medium",
+      "status": "open",
+      "createdBy": 2,
+      "createdAt": "2026-10-21",
+      "id": 13
+    },
+    {
+      "title": "new login bug",
+      "description": "bug found in login page",
+      "priority": "low",
+      "status": "open",
+      "createdBy": 1,
+      "createdAt": "2026-10-21",
+      "id": 14
+    },
+    {
+      "title": "icon mismatch",
+      "description": "icon doesnot match to original app",
+      "priority": "medium",
+      "status": "open",
+      "createdBy": 1,
+      "createdAt": "2026-10-21",
+      "id": 15
+    },
+    {
+      "title": "new data added",
+      "description": "dummy data added",
+      "priority": "medium",
+      "status": "closed",
+      "createdBy": 1,
+      "createdAt": "2026-10-21",
+      "id": 16
+    },
+    {
+      "title": "validation",
+      "description": "form validationis missing",
+      "priority": "medium",
+      "status": "closed",
+      "createdBy": 1,
+      "createdAt": "2026-10-21",
+      "id": 17
+    },
+    {
+      "title": "printer is not working",
+      "description": "printer is not working in office it shows a paper jam error",
+      "priority": "high",
+      "status": "open",
+      "createdBy": 2,
+      "createdAt": "2026-10-22",
+      "id": 18
+    }
+  ],
+  "comments": [
+    {
+      "ticketId": 10,
+      "text": "checked recently",
+      "authorId": 1,
+      "authorName": "Sara",
+      "createdAt": "2026-10-21",
+      "id": 1
+    },
+    {
+      "ticketId": 10,
+      "text": "..",
+      "authorId": 1,
+      "authorName": "Sara",
+      "createdAt": "2026-10-21",
+      "id": 2
+    },
+    {
+      "authorRole": "admin",
+      "ticketId": 12,
+      "text": "issue resolved",
+      "authorId": 3,
+      "authorName": "Adam",
+      "createdAt": "2026-10-21",
+      "id": 3
+    },
+    {
+      "authorRole": "admin",
+      "ticketId": 9,
+      "text": "problem solved",
+      "authorId": 3,
+      "authorName": "Adam",
+      "createdAt": "2026-10-21",
+      "id": 4
+    },
+    {
+      "authorRole": "agent",
+      "ticketId": 18,
+      "text": "please resolve this immediately",
+      "authorId": 2,
+      "authorName": "Ali",
+      "createdAt": "2026-10-22",
+      "id": 5
+    }
+  ]
+}
