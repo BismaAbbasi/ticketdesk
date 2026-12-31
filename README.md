@@ -1,16 +1,48 @@
-# React + Vite
+# TicketDesk
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A support ticket app built with React. Users create and track tickets, agents update their status, and admins get an overview dashboard.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Login with persisted session and protected routes
+- Role-based access for users, agents and admins
+- Create tickets, filter them by status, and comment on them
+- Agents and admins can change ticket status
+- Admin dashboard with ticket counts and a user list
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React, Vite, React Router, TanStack Query, Zustand, React Hook Form, Zod, Axios, json-server, Vitest, React Testing Library and MSW.
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run api   # mock API on http://localhost:3001
+npm run dev   # in a second terminal
+```
+
+To use a different API, set `VITE_API_URL` in a `.env` file.
+
+## Demo accounts
+
+All demo accounts use the password `123456`.
+
+| Role  | Email          |
+| ----- | -------------- |
+| User  | user@test.com  |
+| Agent | agent@test.com |
+| Admin | admin@test.com |
+
+## Scripts
+
+| Command         | Description              |
+| --------------- | ------------------------ |
+| `npm run dev`   | Start the dev server     |
+| `npm run api`   | Start the mock API       |
+| `npm run build` | Create a production build |
+| `npm test`      | Run the tests            |
+
+## Note
+
+This is a learning project. Login runs against a mock API with plain-text demo passwords and a fake token, so it is not suitable for production use.

@@ -9,7 +9,7 @@ export default function TicketCard({ ticket }) {
           <Link to={`/tickets/${ticket.id}`}>{ticket.title}</Link>
         </h3>
         <StatusBadge status={ticket.status} />
-      </div>
+      </div> 
       <p>{ticket.description}</p>
       <div className="card-footer">
         <span>Priority: {ticket.priority}</span>

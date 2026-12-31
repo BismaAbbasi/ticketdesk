@@ -1,6 +1,7 @@
 import { screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { renderApp } from "../../test/renderApp";
+import { useAuthStore } from "../../store/authstore";
 
 describe("Login flow", () => {
   it("logs in and shows the tickets page", async () => {
@@ -31,5 +32,13 @@ describe("Login flow", () => {
     renderApp("/tickets");
 
     expect(await screen.findByText("Sign in to continue")).toBeInTheDocument();
+  });
+
+  it("redirects a non-admin away from the admin page", async () => {
+    useAuthStore.setState({ user: { id: 1, name: "Sara", role: "user" }, token: "t" });
+    renderApp("/admin");
+
+    expect(await screen.findByText("Cannot login to portal")).toBeInTheDocument();
+    expect(screen.queryByText("Admin Dashboard")).not.toBeInTheDocument();
   });
 });

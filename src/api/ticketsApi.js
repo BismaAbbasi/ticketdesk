@@ -1,9 +1,6 @@
 import axiosClient from "./client";
 
-const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
-
 export async function getTickets(params={}){
-     await sleep(3000);  
     const response=await axiosClient.get("/tickets",{
         params:{_sort:"id", _order:"desc",...params},
     })

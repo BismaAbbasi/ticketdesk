@@ -15,11 +15,11 @@ export default class ErrorBoundary extends Component {
     if (this.state.hasError) {
       return (
         <div className="container narrow">
-    <div className="panel">
+          <div className="panel">
             <h2>Something went wrong</h2>
-    <p className="muted">Please try again.</p>
+            <p className="muted">Please try again.</p>
             <button className="btn" onClick={() => window.location.reload()}>
-     Reload page
+              Reload page
             </button>
           </div>
         </div>

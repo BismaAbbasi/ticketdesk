@@ -176,7 +176,7 @@
       "title": "new data added",
       "description": "dummy data added",
       "priority": "medium",
-      "status": "closed",
+      "status": "in-progress",
       "createdBy": 1,
       "createdAt": "2026-10-21",
       "id": 16
@@ -198,6 +198,15 @@
       "createdBy": 2,
       "createdAt": "2026-10-22",
       "id": 18
+    },
+    {
+      "title": "email password mismatch",
+      "description": "email .................",
+      "priority": "high",
+      "status": "open",
+      "createdBy": 1,
+      "createdAt": "2026-10-24",
+      "id": 19
     }
   ],
   "comments": [
@@ -243,6 +252,15 @@
       "authorName": "Ali",
       "createdAt": "2026-10-22",
       "id": 5
+    },
+    {
+      "authorRole": "admin",
+      "ticketId": 16,
+      "text": "problem solved",
+      "authorId": 3,
+      "authorName": "Adam",
+      "createdAt": "2026-10-24",
+      "id": 6
     }
   ]
 }

@@ -23,14 +23,16 @@ export default function App() {
           <Route path="/tickets/new" element={<CreateTicketPage />} />
           <Route path="/tickets/:id" element={<TicketDetailsPage />} />
           
-          <Route 
-            path="/admin" 
-            element={
-              <Suspense fallback={<div className="container">Loading page...</div>}>
-                <AdminPage />
-              </Suspense>
-            } 
-          />
+          <Route element={<RoleRoute allowedRoles={["admin"]} />}>
+            <Route
+              path="/admin"
+              element={
+                <Suspense fallback={<div className="container">Loading page...</div>}>
+                  <AdminPage />
+                </Suspense>
+              }
+            />
+          </Route>
         </Route>
       </Route>
 

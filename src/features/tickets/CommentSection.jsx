@@ -36,9 +36,9 @@ export default function CommentSection({ ticketId }) {
       {comments?.map((comment) => (
         <div key={comment.id} className="comment">
           <strong>{comment.authorName}</strong>
-          <strong>{comment.authorName}</strong>
-<span className="muted"> ({comment.authorRole}) · {comment.createdAt}</span>
-          <span className="muted"> · {comment.createdAt}</span>
+          <span className="muted">
+            {comment.authorRole && ` (${comment.authorRole})`} · {comment.createdAt}
+          </span>
           <p>{comment.text}</p>
         </div>
       ))}
